@@ -74,7 +74,7 @@ El área de trabajo se presenta en una sola ventana dividida verticalmente en tr
   
 <img width="1632" height="999" alt="simulador" src="https://github.com/user-attachments/assets/fb14c68c-71da-4c7c-83cb-e687a41542cd" />
 
-> `[Figura 2.1: Vista general de la interfaz gráfica del Simulador AFD con sus áreas principales identificadas]` 
+> `[Figura 1: Vista general de la interfaz gráfica del Simulador AFD con sus áreas principales identificadas]` 
 
 ---
 
@@ -138,7 +138,7 @@ El alfabeto define el conjunto finito de símbolos de entrada permitidos.
     
 <img width="911" height="243" alt="agg_simbolo" src="https://github.com/user-attachments/assets/29c33492-f5c7-4d98-814a-7751e45a17bb" />
 
-> `[Figura 4.1: Sección del panel central mostrando la adición de símbolos al alfabeto]`
+> `[Figura 2: Sección del panel central mostrando la adición de símbolos al alfabeto]`
 
 4.  Para eliminar un símbolo, escriba el Símbolo y haga clic en el botón **[Eliminar]**.
     > **Nota:** El sistema solo acepta símbolos de longitud 1.
@@ -154,7 +154,7 @@ Define el conjunto finito de estados del autómata.
     
 <img width="905" height="313" alt="agg_estado" src="https://github.com/user-attachments/assets/c6534aef-e000-4e92-82de-2c7cbc7612ec" />
 
-> `[Figura 4.2: Creación de estados 'q0' y 'q1' en el panel central y su aparición en el grafo del panel derecho]`
+> `[Figura 3: Creación de estados 'q0' y 'q1' en el panel central y su aparición en el grafo del panel derecho]`
 
 5.  Para eliminar un estado, escriba el identificador y haga clic en el botón **[Eliminar]**.
     > **Advertencia:** La eliminación de un estado conlleva la eliminación automática de todas las transiciones entrantes y salientes asociadas a dicho estado.
@@ -177,7 +177,7 @@ Define la función de transición $\delta: Q \times \Sigma \to Q$.
 <img width="469" height="168" alt="trans" src="https://github.com/user-attachments/assets/f27d3458-2ce7-4b49-b680-92dfbddc5afc" />
 
 
-> `[Figura 4.3: Proceso de creación de una transición y su actualización en el grafo y la tabla izquierda]`
+> `[Figura 4: Proceso de creación de una transición y su actualización en el grafo y la tabla izquierda]`
 
 ### 4.5 Configuración del Autómata
 Este módulo define el estado inicial ($q_0$) y el conjunto de estados de aceptación ($F$).
@@ -197,7 +197,7 @@ Este módulo define el estado inicial ($q_0$) y el conjunto de estados de acepta
 <img width="485" height="307" alt="inicial_final" src="https://github.com/user-attachments/assets/5b1e22af-8ac1-41ab-81a8-f4fe05c67962" />
 
 
-> `[Figura 4.4: Configuración de estado inicial y estados finales en el panel central con su reflejo visual en el grafo]`
+> `[Figura 5: Configuración de estado inicial y estados finales en el panel central con su reflejo visual en el grafo]`
 
 ### 4.6 Simulación de Cadenas
 Este módulo permite verificar la aceptación o rechazo de una cadena de entrada específica por el autómata definido.
@@ -213,7 +213,7 @@ Este módulo permite verificar la aceptación o rechazo de una cadena de entrada
 <img width="480" height="99" alt="simulacion" src="https://github.com/user-attachments/assets/62e44247-b97f-49f5-a451-01e34e8ebd47" />
 
 
-> `[Figura 4.5: Área de simulación en el panel central mostrando una cadena de entrada]`
+> `[Figura 6: Área de simulación en el panel central mostrando una cadena de entrada]`
 
 **Interpretación de Resultados:**
 * **Animación Visual:** El sistema ejecutará una animación paso a paso en el grafo del **Panel Derecho**. El estado activo se resaltará en amarillo.
@@ -223,7 +223,7 @@ Este módulo permite verificar la aceptación o rechazo de una cadena de entrada
 <img width="403" height="498" alt="Cadena" src="https://github.com/user-attachments/assets/1263c4ef-cbaf-41e4-81c3-d07b7c433d55" />
 
 
-> `[Figura 4.6: Ejemplo de resultado de simulación exitosa (Cadena Aceptada) y fallida (Cadena Rechazada)]`
+> `[Figura 7: Ejemplo de resultado de simulación exitosa (Cadena Aceptada) y fallida (Cadena Rechazada)]`
 
 ### 4.7 Herramientas de Reinicio
 El sistema proporciona una función para reestablecer rápidamente la lógica del autómata.
